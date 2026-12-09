@@ -22,7 +22,7 @@
 
 核心助手名为 **Dony**——一个实时唤醒、可操作系统级任务的 Agent，支持快速模式与任务模式，优先通过 Windows API、Shell、MCP 等直接型操作完成任务，而非间接的 GUI 点击。
 
-视频功能演示和介绍：【耗时半年在Win上完整复刻了苹果智能9+功能-跑马灯Agent操作电脑！intelligentSTUDIO正式发布介绍！】 https://www.bilibili.com/video/BV12h4h6iECi/?share_source=copy_web&vd_source=1c5cd0bad2bd2f12b9362d68b7cb8977
+视频功能演示和介绍： https://www.bilibili.com/video/BV12h4h6iECi/?share_source=copy_web&vd_source=1c5cd0bad2bd2f12b9362d68b7cb8977
 
 给个三连谢谢
 
