@@ -22,6 +22,8 @@
 
 核心助手名为 **Dony**——一个实时唤醒、可操作系统级任务的 Agent，支持快速模式与任务模式，优先通过 Windows API、Shell、MCP 等直接型操作完成任务，而非间接的 GUI 点击。
 
+<p align="center">稍等，这里有个GIF演示</p>
+
 <p align="center">
   <img src="assets/desktop-demo.gif" width="100%" alt="intelligentSTUDIO 桌面演示">
 </p>
