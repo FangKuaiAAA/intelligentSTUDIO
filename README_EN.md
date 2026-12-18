@@ -22,6 +22,10 @@ A system-level AI assistant for Windows. It deeply integrates conversation, visu
 
 The core assistant is named **Dony** — a real-time, on-demand Agent that can carry out system-level tasks. It supports Fast Mode and Task Mode, and prioritizes completing tasks through direct operations such as the Windows API, Shell, and MCP rather than indirect GUI clicks.
 
+<p align="center">
+  <img src="assets/desktop-demo.gif" width="100%" alt="intelligentSTUDIO desktop demo">
+</p>
+
 Video demo & introduction: [Spent half a year fully recreating 9+ Apple Intelligence features on Windows — a marquee Agent that operates the computer! intelligentSTUDIO official release introduction!] https://www.bilibili.com/video/BV12h4h6iECi/?share_source=copy_web&vd_source=1c5cd0bad2bd2f12b9362d68b7cb8977
 
 Please like, coin, and follow (Bilibili "三连") — thank you!
